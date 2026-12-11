@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUST — Локации и РТ (Монументы)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">RUST<span>WIKI</span></a></div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="monuments.html" class="active">Локации</a>
+            <a href="weapons.html">Оружие</a>
+            <a href="armor.html">Одежда и броня</a>
+            <a href="tips.html">Новичкам</a>
+        </nav>
+    </header>
+
+    <!-- 1. ЭЛИТНЫЕ РТ (КРАСНАЯ КАРТА И ВЫСОКАЯ РАДИАЦИЯ) -->
+    <section>
+        <h2>Элитные локации (3-й тир)</h2>
+
+        <div class="card card-launch">
+            <h3>Космодром (Launch Site)</h3>
+            <p>Самая большая и опасная наземная РТ. Главную ракетную площадку охраняет танк «Брэдли», а на крыше главного здания спрятаны элитные ящики и сильная радиация.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Красная + предохранители</strong></span>
+                <span>Радиация: <strong>Высокая (нужен хазмат)</strong></span>
+                <span>Охрана: <strong>Танк «Брэдли»</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-oilrig">
+            <h3>Большая и Малая нефтевышки (Oil Rig)</h3>
+            <p>Морские платформы в океане, куда можно добраться на лодке или коптере. После активации закрытого ящика вылетает чинук с тяжёлыми учёными.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Синяя и Красная</strong></span>
+                <span>Радиация: <strong>Нет</strong></span>
+                <span>Охрана: <strong>Учёные + Тяжёлый спецназ</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-tunnels">
+            <h3>Военные туннели (Military Tunnels)</h3>
+            <p>Подземный бункер, заполненный агрессивными учёными в синих костюмах. Внутри много военных и элитных ящиков с топовым оружием.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Красная</strong></span>
+                <span>Радиация: <strong>Средняя</strong></span>
+                <span>Охрана: <strong>Учёные с MP5 и LR-300</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-silo">
+            <h3>Ракетная шахта (Missile Silo)</h3>
+            <p>Многоуровневый подземный комплекс с ядерной боеголовкой. Чем глубже спускаешься по этажам, тем сильнее учёные и лучше лут.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Синяя</strong></span>
+                <span>Радиация: <strong>Средняя</strong></span>
+                <span>Охрана: <strong>Учёные + Турели</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-underwater">
+            <h3>Подводные лаборатории</h3>
+            <p>Секретные базы на дне океана, куда можно попасть только с аквалангом или на субмарине. Отличное место для спокойного фарма компонентов и синих карт.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Зелёная и Синяя</strong></span>
+                <span>Радиация: <strong>Нет</strong></span>
+                <span>Охрана: <strong>Подводные учёные</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. СРЕДНИЕ РТ (СИНЯЯ И ЗЕЛЁНАЯ КАРТЫ) -->
+    <section>
+        <h2>Локации среднего уровня (2-й тир)</h2>
+
+        <div class="card card-airfield">
+            <h3>Аэропорт (Airfield)</h3>
+            <p>Большая открытая территория с ангарами, вышкой и подземными туннелями. Отличное место для поиска синей ключ-карты и переработки компонентов.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Зелёная -> даёт Синюю</strong></span>
+                <span>Радиация: <strong>Низкая / Средняя</strong></span>
+                <span>Переработчик: <strong>Есть (в ангаре)</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-trainyard">
+            <h3>Железнодорожное депо (Train Yard)</h3>
+            <p>Крупный сортировочный узел с множеством вагонов, кранов и административным зданием с головоломкой.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Зелёная -> даёт Синюю</strong></span>
+                <span>Радиация: <strong>Средняя</strong></span>
+                <span>Переработчик: <strong>Есть</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-watertreatment">
+            <h3>Очистные сооружения (Water Treatment)</h3>
+            <p>Просторная локация с огромным количеством бочек, ящиков и подземным тоннелем для поездов.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Зелёная -> даёт Синюю</strong></span>
+                <span>Радиация: <strong>Средняя (в некоторых зонах)</strong></span>
+                <span>Переработчик: <strong>Есть</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-powerplant">
+            <h3>Электростанция (Power Plant)</h3>
+            <p>Территория с градирнями и реакторами. Имеет довольно сложную головоломку с рубильниками и сильной радиацией у реактора.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Зелёная -> даёт Синюю</strong></span>
+                <span>Радиация: <strong>Средняя / Высокая</strong></span>
+                <span>Переработчик: <strong>Есть</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-dome">
+            <h3>Сфера (The Dome)</h3>
+            <p>Огромный металлический шар без дверей и ключ-карт. Чтобы забрать 4 военных ящика на самом верху, нужно аккуратно забраться по балкам.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Не нужна</strong></span>
+                <span>Радиация: <strong>Низкая (хватит одежды)</strong></span>
+                <span>Охрана: <strong>Нет (только паркур)</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-arctic">
+            <h3>Арктическая база (Arctic Research Base)</h3>
+            <p>Исследовательский центр в зимнем биоме. Внутри много военных ящиков, учёных и стоят уникальные снегоходы.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Синяя</strong></span>
+                <span>Радиация: <strong>Нет (сильный холод)</strong></span>
+                <span>Охрана: <strong>Учёные</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. СТАРТОВЫЕ РТ (ДЛЯ НАЧАЛА ВАЙПА) -->
+    <section>
+        <h2>Стартовые локации (1-й тир)</h2>
+
+        <div class="card card-gasstation">
+            <h3>Заправка и Супермаркет</h3>
+            <p>Маленькие придорожные РТ, идеальные для первых 15 минут игры. Внутри всегда есть переработчик, ящики с едой и зелёная ключ-карта.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Не нужна -> даёт Зелёную</strong></span>
+                <span>Радиация: <strong>Нет</strong></span>
+                <span>Переработчик: <strong>Есть</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-harbor">
+            <h3>Порт (Большой и Малый Harbor)</h3>
+            <p>Прибрежные доки с контейнерами и кораблями. Очень безопасное место для новичков, чтобы нафармить скрап и получить зелёную карту.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Не нужна -> даёт Зелёную</strong></span>
+                <span>Радиация: <strong>Нет</strong></span>
+                <span>Переработчик: <strong>Есть</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-satellite">
+            <h3>Спутниковые тарелки и Свалка</h3>
+            <p>Открытые локации для фарма бочек и ящиков с инструментами. На Свалке также можно найти и заправить старые машины.</p>
+            <div class="stats">
+                <span>Карта доступа: <strong>Не нужна -> даёт Зелёную</strong></span>
+                <span>Радиация: <strong>Низкая</strong></span>
+                <span>Переработчик: <strong>Есть</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. МИРНЫЕ ЗОНЫ -->
+    <section>
+        <h2>Мирные города (Safe Zones)</h2>
+
+        <div class="card card-outpost">
+            <h3>Город учёных (Outpost)</h3>
+            <p>Полностью безопасная зона под защитой автоматических турелей. Здесь можно безопасно переработать ресурсы, купить верстаки, ресурсы и оружие в автоматах.</p>
+            <div class="stats">
+                <span>PvP: <strong>Запрещено (турели убивают)</strong></span>
+                <span>Сервисы: <strong>Переработчик, 1-й верстак, НПЗ</strong></span>
+                <span>Магазины: <strong>Ресурсы, оружие, коптеры</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-bandit">
+            <h3>Лагерь бандитов (Bandit Camp)</h3>
+            <p>Поселение на болотах с казино (колесо фортуны, покер) и торговцами военного оружия (LR-300, M39, L96).</p>
+            <div class="stats">
+                <span>PvP: <strong>Запрещено</strong></span>
+                <span>Развлечения: <strong>Рулетка на скрап</strong></span>
+                <span>Магазины: <strong>Военное оружие, вертолёты</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 RUSTWIKI. Фан-проект об игре Rust, не связанный с Facepunch Studios.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

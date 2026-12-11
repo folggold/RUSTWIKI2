@@ -1,0 +1,448 @@
+:root {
+    --bg-dark: #141413;
+    --bg-card: #1f1e1c;
+    --rust-orange: #cd412b;
+    --rust-hover: #e04f38;
+    --text-main: #e4dad1;
+    --text-muted: #9b928a;
+    --border-color: #33302d;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* Навигация */
+header {
+    background-color: rgba(20, 20, 19, 0.95);
+    border-bottom: 2px solid var(--rust-orange);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: var(--text-main);
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: var(--rust-orange);
+}
+
+nav a {
+    color: var(--text-main);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: var(--rust-orange);
+}
+
+/* Главный экран */
+.hero {
+    background: linear-gradient(rgba(20, 20, 19, 0.75), rgba(20, 20, 19, 0.95)),
+                url('https://unsplash.com') center/cover;
+    padding: 6rem 5%;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    color: var(--text-muted);
+    max-width: 650px;
+    margin: 0 auto 2rem;
+    font-size: 1.1rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--rust-orange);
+    color: #fff;
+    text-decoration: none;
+    padding: 0.9rem 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 3px;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--rust-hover);
+}
+
+/* Секции */
+section {
+    padding: 4rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2 {
+    font-size: 2rem;
+    text-transform: uppercase;
+    border-left: 4px solid var(--rust-orange);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 1.5rem;
+    border-radius: 4px;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--rust-orange);
+}
+
+.card h3 {
+    color: var(--rust-orange);
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+@media (max-width: 600px) {
+    .hero h1 { font-size: 2.2rem; }
+    nav { display: none; }
+}
+
+/* Ссылка в логотипе и активный пункт меню */
+.logo a {
+    color: inherit;
+    text-decoration: none;
+}
+
+nav a.active {
+    color: var(--rust-orange);
+}
+
+/* Плашки характеристик внутри карточек */
+.stats {
+    margin-top: 1rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.stats strong {
+    color: var(--text-main);
+}
+   
+
+
+
+
+
+/* Индивидуальные стили для каждой карточки на странице оружия */
+.card-ak {
+    border-left: 5px solid #e04f38; /* Ярко-оранжевый акцент для калаша */
+    background: linear-gradient(90deg, #2a1d1b 0%, #1f1e1c 100%);
+}
+
+.card-thompson {
+    border-left: 5px solid #d49b35; /* Золотистый/песочный */
+}
+
+.card-sar {
+    border-left: 5px solid #6c8c69; /* Военный зелёный */
+}
+
+.card-revolver {
+    border-left: 5px solid #7d7873; /* Стальной серый */
+}
+
+.card-c4 {
+    border-left: 5px solid #c92a2a; /* Красный для C4 */
+    background: linear-gradient(90deg, #2161bb00 0%, #1f1e1c 100%);
+}
+
+.card-rocket {
+    border-left: 5px solid #e67700; /* Огненный для ракеты */
+    background: linear-gradient(90deg, #292016 0%, #1f1e1c 100%);
+}
+
+.card-satchel {
+    border-left: 5px solid #8c6239; /* Коричневый/мешковина */
+}
+.card-derevo {
+    border-left: 5px solid #a36767; /* Коричневый/мешковина */
+}
+.card-kostanka {
+    border-left: 5px solid #e21e1e; /* Коричневый/мешковина */
+}
+.card-kofe {
+    border-left: 5px solid #1ea4e2; /* Коричневый/мешковина */
+}
+/* Бегающий кабан на главной */
+.running-boar {
+    position: fixed;
+    bottom: 10px;
+    left: -150px;
+    width: 240px; /* Размер кабана, можешь поменять */
+    z-index: 999;
+    pointer-events: none; /* Чтобы не мешал нажимать на кнопки и текст под ним */
+    animation: boarPatrol 16s linear infinite;
+}
+
+@keyframes boarPatrol {
+    0% {
+        left: -150px;
+        transform: scaleX(1); /* Смотрит вправо */
+    }
+    49% {
+        left: calc(100vw + 20px);
+        transform: scaleX(1);
+    }
+    50% {
+        left: calc(100vw + 20px);
+        transform: scaleX(-1); /* Разворачивается влево */
+    }
+    99% {
+        left: -150px;
+        transform: scaleX(-1);
+    }
+    100% {
+        left: -150px;
+        transform: scaleX(1);
+    }
+}
+
+
+
+
+
+
+
+/* Карточки с картинкой справа */
+.card-with-img {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.card-info {
+    flex: 1; /* Текст занимает всё доступное место слева */
+}
+
+.card-img {
+    width: 110px; /* Размер картинки, можешь поменять */
+    height: 110px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* На узких экранах (телефонах) картинка встанет над текстом */
+@media (max-width: 600px) {
+    .card-with-img {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+}
+
+
+
+одежда 
+/* === ИНДИВИДУАЛЬНЫЕ СТИЛИ ДЛЯ СТРАНИЦЫ ОДЕЖДЫ И БРОНИ (armor.html) === */
+
+/* 1. Базовая одежда */
+.card-burlap {
+    border-left: 5px solid #a89984; /* Цвет мешковины */
+}
+
+.card-hide {
+    border-left: 5px solid #8c5a32; /* Кожаный коричневый */
+}
+
+.card-tshirt {
+    border-left: 5px solid #66757f; /* Тканевый серо-синий */
+}
+
+.card-hoodie {
+    border-left: 5px solid #4a7c59; /* Лесной зелёный */
+    background: linear-gradient(90deg, #1b241e 0%, #1f1e1c 100%);
+}
+
+.card-pants {
+    border-left: 5px solid #3b5998; /* Джинсовый синий */
+}
+
+.card-boots {
+    border-left: 5px solid #5c4033; /* Тёмно-коричневый */
+}
+
+/* 2. Защитные костюмы */
+.card-hazmat {
+    border-left: 5px solid #eab308; /* Ярко-жёлтый хазмат */
+    background: linear-gradient(90deg, #292414 0%, #1f1e1c 100%);
+}
+
+.card-wetsuit {
+    border-left: 5px solid #0284c7; /* Морской синий */
+    background: linear-gradient(90deg, #15222b 0%, #1f1e1c 100%);
+}
+
+.card-snowsuit {
+    border-left: 5px solid #bae6fd; /* Ледяной голубой */
+    background: linear-gradient(90deg, #1c252b 0%, #1f1e1c 100%);
+}
+
+.card-bone-armor {
+    border-left: 5px solid #e7e5e4; /* Костяной белый */
+}
+
+/* 3. Броня */
+.card-wood-armor {
+    border-left: 5px solid #9a6b42; /* Древесный */
+}
+
+.card-roadsign {
+    border-left: 5px solid #d97706; /* Ржаво-оранжевый дорожный знак */
+    background: linear-gradient(90deg, #292016 0%, #1f1e1c 100%);
+}
+
+.card-riot {
+    border-left: 5px solid #475569; /* Тёмно-серый спецназ */
+}
+
+.card-hqm {
+    border-left: 5px solid #38bdf8; /* Топовый МВК-металл */
+    background: linear-gradient(90deg, #16232b 0%, #1f1e1c 100%);
+}
+
+.card-heavy {
+    border-left: 5px solid #991b1b; /* Тяжёлый красный */
+    background: linear-gradient(90deg, #291616 0%, #1f1e1c 100%);
+}
+
+/* 4. Специальное снаряжение */
+.card-wolf {
+    border-left: 5px solid #78716c; /* Волчий серый */
+}
+
+.card-nvg {
+    border-left: 5px solid #22c55e; /* Зелёный свет ПНВ */
+    background: linear-gradient(90deg, #15261b 0%, #1f1e1c 100%);
+}
+
+.card-diving {
+    border-left: 5px solid #06b6d4; /* Бирюзовый подводный */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* === ИНДИВИДУАЛЬНЫЕ ЦВЕТА КАРТОЧЕК ЛОКАЦИЙ (monuments.html) === */
+
+/* Элитные (Красный акцент) */
+.card-launch, .card-oilrig, .card-tunnels, .card-silo, .card-underwater {
+    border-left: 5px solid #dc2626;
+    background: linear-gradient(90deg, #291818 0%, #1f1e1c 100%);
+}
+
+/* Средние (Синий / Голубой акцент) */
+.card-airfield, .card-trainyard, .card-watertreatment, .card-powerplant, .card-dome, .card-arctic {
+    border-left: 5px solid #2563eb;
+    background: linear-gradient(90deg, #17202e 0%, #1f1e1c 100%);
+}
+
+/* Стартовые (Зелёный акцент) */
+.card-gasstation, .card-harbor, .card-satellite {
+    border-left: 5px solid #16a34a;
+}
+
+/* Мирные города (Золотистый акцент) */
+.card-outpost, .card-bandit {
+    border-left: 5px solid #eab308;
+    background: linear-gradient(90deg, #292414 0%, #1f1e1c 100%);
+}
+
+
+
+
+
+
+/* === ИНДИВИДУАЛЬНЫЕ ЦВЕТА КАРТОЧЕК СОВЕТОВ (tips.html) === */
+.card-tip-bag, .card-tip-road, .card-tip-spot {
+    border-left: 5px solid #22c55e; /* Зелёный — старт */
+}
+
+.card-tip-tc, .card-tip-airlock, .card-tip-softside, .card-tip-doors {
+    border-left: 5px solid #f59e0b; /* Янтарный — строительство и защита */
+    background: linear-gradient(90deg, #292216 0%, #1f1e1c 100%);
+}
+
+.card-tip-safezone, .card-tip-meds, .card-tip-sound {
+    border-left: 5px solid #ef4444; /* Красный — выживание и PvP */
+}
+
+
+
+
+
+

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUST — Одежда и броня</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">RUST<span>WIKI</span></a></div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="monuments.html">Локации</a>
+            <a href="weapons.html">Оружие</a>
+            <a href="armor.html" class="active">Одежда и броня</a>
+            <a href="tips.html">Новичкам</a>
+        </nav>
+    </header>
+
+    <!-- 1. БАЗОВАЯ ОДЕЖДА (ПОД БРОНЮ) -->
+    <section>
+        <h2>Базовая одежда (слот под броню)</h2>
+
+        <div class="card card-burlap">
+            <h3>Одежда из мешковины (Рубашка, штаны, шапка, ботинки)</h3>
+            <p>Самая дешёвая одежда для старта на пляже. Даёт минимальную защиту от пуль и холода, но позволяет носить поверх себя броню.</p>
+            <div class="stats">
+                <span>Верстак: <strong>Не нужен</strong></span>
+                <span>Защита от пуль: <strong>5–10%</strong></span>
+                <span>Радиация: <strong>Низкая</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-hide">
+            <h3>Одежда из кожи (Пончо, штаны, ботинки, перчатки)</h3>
+            <p>Отличный вариант для зимнего биома и начала вайпа. Хорошо согревает и даёт неплохую защиту от животных и стрел.</p>
+            <div class="stats">
+                <span>Верстак: <strong>Не нужен</strong></span>
+                <span>Защита от пуль: <strong>10–15%</strong></span>
+                <span>Холод: <strong>Отличная защита</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-tshirt">
+            <h3>Футболка и длинная футболка</h3>
+            <p>Простая одежда на торс, которую можно надеть под броню, если нет толстовки. Имеет слабую защиту от холода.</p>
+            <div class="stats">
+                <span>Верстак: <strong>1 ур.</strong></span>
+                <span>Защита от пуль: <strong>5–10%</strong></span>
+                <span>Слот: <strong>Торс</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-hoodie">
+            <h3>Толстовка (Hoodie)</h3>
+            <p>Лучшая одежда для верхней части тела в связке с бронёй. Даёт максимальный бонус к защите и хорошо греет ночью.</p>
+            <div class="stats">
+                <span>Верстак: <strong>2 ур.</strong></span>
+                <span>Защита от пуль: <strong>15%</strong></span>
+                <span>Радиация: <strong>+8%</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-pants">
+            <h3>Штаны (Pants)</h3>
+            <p>Лучшие штаны в игре, которые надеваются под дорожный или МВК-килт. Дают максимальную защиту ног среди всей одежды.</p>
+            <div class="stats">
+                <span>Верстак: <strong>2 ур.</strong></span>
+                <span>Защита от пуль: <strong>15%</strong></span>
+                <span>Радиация: <strong>+8%</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-boots">
+            <h3>Ботинки (Boots) и тактические перчатки</h3>
+            <p>Незаменимое дополнение к любому сету. Ботинки защищают ноги от пуль и холода, а перчатки убирают раскачку прицела.</p>
+            <div class="stats">
+                <span>Верстак: <strong>1 ур. / Магазин</strong></span>
+                <span>Защита от пуль: <strong>10% (ботинки)</strong></span>
+                <span>Бонус: <strong>Стабильность прицела</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. ЗАЩИТНЫЕ КОСТЮМЫ (ЦЕЛЬНЫЕ) -->
+    <section>
+        <h2>Защитные костюмы (цельные)</h2>
+
+        <div class="card card-hazmat">
+            <h3>Антирадиационный костюм (Хазмат)</h3>
+            <p>Самый популярный костюм для роума и зачистки РТ. Занимает все слоты сразу, полностью защищает от радиации на любых локациях и даёт 30% брони по всему телу.</p>
+            <div class="stats">
+                <span>Верстак: <strong>2 ур.</strong></span>
+                <span>Защита от пуль: <strong>30% (всё тело)</strong></span>
+                <span>Радиация: <strong>50% (максимум для РТ)</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-wetsuit">
+            <h3>Гидрокостюм (Wetsuit)</h3>
+            <p>Позволяет плавать в ледяной воде без потери здоровья от переохлаждения. Идеален для фарма подводных ящиков и нефтянок.</p>
+            <div class="stats">
+                <span>Верстак: <strong>1 ур.</strong></span>
+                <span>Защита от пуль: <strong>10%</strong></span>
+                <span>Вода: <strong>Защита от холода</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-snowsuit">
+            <h3>Зимний / Снежный костюм (Arctic Suit)</h3>
+            <p>Улучшенный вариант хазмата для снежного биома. Сохраняет защиту от пуль и радиации, но даёт максимальную защиту от мороза.</p>
+            <div class="stats">
+                <span>Верстак: <strong>2 ур. (Скин)</strong></span>
+                <span>Защита от пуль: <strong>30%</strong></span>
+                <span>Холод: <strong>+33%</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-bone-armor">
+            <h3>Костяная броня</h3>
+            <p>Дешёвый цельный комплект для старта. Даёт хорошую защиту для начала вайпа, но поверх неё нельзя надеть другую одежду и обувь.</p>
+            <div class="stats">
+                <span>Верстак: <strong>Не нужен</strong></span>
+                <span>Защита от пуль: <strong>25%</strong></span>
+                <span>Ограничение: <strong>Одежду нельзя</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. БРОНЯ (НАДЕВАЕТСЯ ПОВЕРХ ОДЕЖДЫ) -->
+    <section>
+        <h2>Броня (надевается поверх одежды)</h2>
+
+        <div class="card card-wood-armor">
+            <h3>Деревянная броня (Шлем, нагрудник, поножи)</h3>
+            <p>Самая простая броня, крафтится из дерева и верёвок без верстака. Отлично подходит для первых перестрелок с луками и револьверами.</p>
+            <div class="stats">
+                <span>Верстак: <strong>Не нужен</strong></span>
+                <span>Защита от пуль: <strong>10–15% (+одежда)</strong></span>
+                <span>Цена: <strong>Очень дешёвая</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-roadsign">
+            <h3>Броня из дорожных знаков (Кофейка и килт)</h3>
+            <p>Золотая середина по цене и качеству. В связке с толстовкой, штанами и шлемом-кофейкой даёт отличную защиту для середины вайпа.</p>
+            <div class="stats">
+                <span>Верстак: <strong>2 ур.</strong></span>
+                <span>Защита от пуль: <strong>20% тело / 35% голова</strong></span>
+                <span>Материалы: <strong>Дорожные знаки</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-riot">
+            <h3>Шлем спецназа (Riot Helmet) и ведро-шлем</h3>
+            <p>Бюджетные шлемы 1-го верстака. Хорошо защищают от стрел и холодного оружия, но уступают кофейке против пуль.</p>
+            <div class="stats">
+                <span>Верстак: <strong>1 ур.</strong></span>
+                <span>Защита от пуль: <strong>20–25%</strong></span>
+                <span>Слот: <strong>Голова</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-hqm">
+            <h3>МВК-броня (Железная маска и нагрудник)</h3>
+            <p>Топовая боевая броня в игре из металла высокого качества. Максимально снижает урон в голову и тело в эндгейме.</p>
+            <div class="stats">
+                <span>Верстак: <strong>3 ур.</strong></span>
+                <span>Защита от пуль: <strong>25% тело / 50% голова</strong></span>
+                <span>Материалы: <strong>МВК и кожа</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-heavy">
+            <h3>Тяжёлая броня (Heavy Plate)</h3>
+            <p>Сверхтяжёлый комплект для обороны базы и турельных позиций. Даёт огромную защиту, но сильно замедляет бег и закрывает обзор в шлеме.</p>
+            <div class="stats">
+                <span>Верстак: <strong>2 ур.</strong></span>
+                <span>Защита от пуль: <strong>40% тело / 75% голова</strong></span>
+                <span>Штраф: <strong>Замедление -40%</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ГОЛОВНЫЕ УБОРЫ И СПЕЦСНАРЯЖЕНИЕ -->
+    <section>
+        <h2>Специальное снаряжение</h2>
+
+        <div class="card card-wolf">
+            <h3>Волчий головной убор (Волчья голова)</h3>
+            <p>Популярный головной убор начала и середины игры. В паре с банданой даёт защиту головы на уровне кофейки (35%), но не требует 2-го верстака.</p>
+            <div class="stats">
+                <span>Верстак: <strong>1 ур. (или без него)</strong></span>
+                <span>Защита от пуль: <strong>30% (+5% бандана)</strong></span>
+                <span>Материалы: <strong>Череп волка</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-nvg">
+            <h3>Прибор ночного видения (ПНВ)</h3>
+            <p>Позволяет видеть в полной темноте без фонарика, не выдавая свою позицию врагам. Питается от аккумуляторов или верстака.</p>
+            <div class="stats">
+                <span>Верстак: <strong>2 ур.</strong></span>
+                <span>Защита от пуль: <strong>15%</strong></span>
+                <span>Функция: <strong>Ночное зрение</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-diving">
+            <h3>Снаряжение дайвера (Маска, баллон, ласты)</h3>
+            <p>Позволяет дышать под водой и быстро плавать. Обязательный набор для лутания затонувших кораблей и подводных лабораторий.</p>
+            <div class="stats">

@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUST — Оружие и взрывчатка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo"><a href="index.html">RUST<span>WIKI</span></a></div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="monuments.html">Локации</a>
+            <a href="weapons.html" class="active">Оружие</a>
+            <a href="armor.html">Одежда и броня</a>
+            <a href="tips.html">Новичкам</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Автоматы и пулемёты</h2>
+
+        <div class="card card-ak card-with-img">
+            <div class="card-info">
+                <h3>Штурмовая винтовка (AK-47)</h3>
+                <p>Самый мощный крафтовый автомат в игре. Высокий урон и скорострельность, но требует контроля отдачи и изучения на 3-м верстаке.</p>
+                <div class="stats">
+                    <span>Урон: <strong>50</strong></span>
+                    <span>Верстак: <strong>3 ур.</strong></span>
+                </div>
+            </div>
+            <img src="weapon_05_no_bg.png" alt="AK-47" class="card-img">
+        </div>
+
+        <div class="card card-lr300">
+            <h3>LR-300</h3>
+            <p>Военная штурмовая винтовка с очень мягкой отдачей и высокой скорострельностью. Не крафтится — покупается в лагере бандитов или выпадает из ящиков.</p>
+            <div class="stats">
+                <span>Урон: <strong>40</strong></span>
+                <span>Верстак: <strong>Только лут / покупка</strong></span>
+            </div>
+            <img src="lr300.png" alt="лрк" class="card-img">
+        </div>
+
+        <div class="card card-m249 card-with-img">
+            <div class="card-info">
+                <h3>Пулемёт M249</h3>
+                <p>Тяжёлый ручной пулемёт на 100 патронов. Выпадает только с вертолёта или танка «Брэдли».</p>
+                <div class="stats">
+                    <span>Урон: <strong>65</strong></span>
+                    <span>Верстак: <strong>Только лут</strong></span>
+                </div>
+            </div>
+            <img src="weapon_08_no_bg.png" alt="M249" class="card-img">
+        </div>
+
+        <div class="card card-hmlmg card-with-img">
+            <div class="card-info">
+                <h3>Самодельный пулемёт (HMLMG)</h3>
+                <p>Крафтовый пулемёт на 60 патронов с высоким уроном. Отлично подходит для обороны базы и рейдов.</p>
+                <div class="stats">
+                    <span>Урон: <strong>55</strong></span>
+                    <span>Верстак: <strong>3 ур.</strong></span>
+                </div>
+                <img src="m249.png" alt="HMLG" class="card-img">
+            </div>
+        
+        </div>
+
+        <div class="card card-minigun">
+            <h3>Миниган</h3>
+            <p>Тяжёлый шестиствольный пулемёт с огромной скорострельностью. Добывается с тяжёлых учёных или в элитных ящиках.</p>
+            <div class="stats">
+                <span>Урон: <strong>35</strong></span>
+                <span>Верстак: <strong>Только лут</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Пистолеты-пулемёты</h2>
+
+        <div class="card card-thompson card-with-img">
+            <div class="card-info">
+                <h3>Томпсон (Thompson)</h3>
+                <p>Надёжный пистолет-пулемёт с низким разбросом. Отлично подходит для ближних и средних дистанций в середине вайпа.</p>
+                <div class="stats">
+                    <span>Урон: <strong>38</strong></span>
+                    <span>Верстак: <strong>2 ур.</strong></span>
+                </div>
+            </div>
+            <img src="томпеи.jpg" alt="Томпсон" class="card-img">
+        </div>
+
+        <div class="card card-mp5">
+            <h3>MP5A4</h3>
+            <p>Скорострельный военный пистолет-пулемёт с магазином на 30 патронов и предсказуемой отдачей.</p>
+            <div class="stats">
+                <span>Урон: <strong>35</strong></span>
+                <span>Верстак: <strong>3 ур.</strong></span>
+            </div>
+            <img src="mp5.png" alt="пятка" class="card-img">
+        </div>
+
+        <div class="card card-custom card-with-img">
+            <div class="card-info">
+                <h3>Самодельный ПП (Custom SMG)</h3>
+                <p>Компактный ПП с высокой скорострельностью. Идеален в упор, но быстро теряет урон на дистанции.</p>
+                <div class="stats">
+                    <span>Урон: <strong>30</strong></span>
+                    <span>Верстак: <strong>2 ур.</strong></span>
+                </div>
+            </div>
+            <img src="weapon_09_no_bg.png" alt="Custom SMG" class="card-img">
+        </div>
+
+        <div class="card card-handmadesmg">
+            <h3>Кустарный ПП (Handmade SMG)</h3>
+            <p>Простой самодельный пистолет-пулемёт начального уровня с небольшим магазином.</p>
+            <div class="stats">
+                <span>Урон: <strong>28</strong></span>
+                <span>Верстак: <strong>1 ур.</strong></span>
+            </div>
+            <img src="kest.png" alt="Берданка" class="card-img">
+        </div>
+    </section>
+
+    <section>
+        <h2>Винтовки и снайперское оружие</h2>
+
+        <div class="card card-sar card-with-img">
+            <div class="card-info">
+                <h3>Полуавтоматическая винтовка (Берданка)</h3>
+                <p>Дешёвая и точная винтовка для дальних перестрелок. Лучшее соотношение цены и эффективности на 2-м верстаке.</p>
+                <div class="stats">
+                    <span>Урон: <strong>40</strong></span>
+                    <span>Верстак: <strong>2 ур.</strong></span>
+                </div>
+            </div>
+            <img src="weapon_01_no_bg.png" alt="Берданка" class="card-img">
+        </div>
+
+        <div class="card card-sks card-with-img">
+            <div class="card-info">
+                <h3>Самозарядный карабин СКС</h3>
+                <p>Надёжная полуавтоматическая винтовка с хорошим уроном и удобным прицелом для средних дистанций.</p>
+                <div class="stats">
+                    <span>Урон: <strong>45</strong></span>
+                    <span>Верстак: <strong>2 ур.</strong></span>
+                </div>
+            </div>
+            <img src="weapon_06_no_bg.png" alt="СКС" class="card-img">
+        </div>
+
+        <div class="card card-m39">
+            <h3>Винтовка M39</h3>
+            <p>Военная марксманская винтовка на 20 патронов. Покупается в лагере бандитов или выпадает в элитных ящиках.</p>
+            <div class="stats">
+                <span>Урон: <strong>50</strong></span>
+                <span>Верстак: <strong>Только лут / покупка</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-bolt card-with-img">
+            <div class="card-info">
+                <h3>Винтовка со скользящим затвором (Болтовка)</h3>
+                <p>Классическая снайперская винтовка на 4 патрона. Незаменима для отстрела с крыш и дальних дистанций.</p>
+                <div class="stats">
+                    <span>Урон: <strong>80</strong></span>
+                    <span>Верстак: <strong>3 ур.</strong></span>
+                </div>
+            </div>
+            <img src="db.png" alt="Болтовка" class="card-img">
+        </div>
+
+        <div class="card card-l96 card-with-img">
+            <div class="card-info">
+                <h3>Снайперская винтовка L96</h3>
+                <p>Самая дальнобойная винтовка в игре практически без падения пули на дистанции. Покупается в лагере бандитов.</p>
+                <div class="stats">
+                    <span>Урон: <strong>80</strong></span>
+                    <span>Верстак: <strong>Только лут / покупка</strong></span>
+                </div>
+            </div>
+            <img src="weapon_10_no_bg.png" alt="L96" class="card-img">
+        </div>
+    </section>
+    <section>
+        <h2>Пистолеты и револьверы</h2>
+
+        <div class="card card-revolver card-with-img">
+            <div class="card-info">
+                <h3>Револьвер</h3>
+                <p>Простое оружие начального этапа. Не требует дорогих компонентов, легко крафтится в первые часы после вайпа.</p>
+                <div class="stats">
+                    <span>Урон: <strong>35</strong></span>
+                    <span>Верстак: <strong>1 ур.</strong></span>
+                </div>
+            </div>
+            <img src="ревик.jpg" alt="Револьвер" class="card-img">
+        </div>
+
+        <div class="card card-sap card-with-img">
+            <div class="card-info">
+                <h3>Полуавтоматический пистолет (Пешка)</h3>
+                <p>Быстрый и дешёвый пистолет на 10 патронов. Отличный переходный вариант между револьвером и ПП.</p>
+                <div class="stats">
+                    <span>Урон: <strong>40</strong></span>
+                    <span>Верстак: <strong>2 ур.</strong></span>
+                </div>
+            </div>
+            <img src="pewka.jpg" alt="Пешка" class="card-img">
+        </div>
+
+        <div class="card card-python">
+            <h3>Револьвер Питон (Python)</h3>
+            <p>Мощный шестизарядный револьвер с высоким уроном в голову и сильной отдачей.</p>
+            <div class="stats">
+                <span>Урон: <strong>55</strong></span>
+                <span>Верстак: <strong>2 ур.</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-hcrevolver">
+            <h3>Крупнокалиберный револьвер</h3>
+            <p>Тяжёлый револьвер под винтовочный патрон 5.56. Наносит огромный урон, но медленно перезаряжается.</p>
+            <div class="stats">
+                <span>Урон: <strong>65</strong></span>
+                <span>Верстак: <strong>2 ур.</strong></span>
+            </div>
+            <img src="hcrevolver.png" alt="Крупнокалиберный револьвер" class="card-img">
+        </div>
+
+        <div class="card card-m92">
+            <h3>Пистолет M92</h3>
+            <p>Военный пистолет на 15 патронов с высокой скорострельностью. Покупается в лагере бандитов.</p>
+            <div class="stats">
+                <span>Урон: <strong>45</strong></span>
+                <span>Верстак: <strong>Только лут / покупка</strong></span>
+            </div>
+            <img src="m92.png" alt="берета или м9" class="card-img">
+        </div>
+
+        <div class="card card-proto17">
+            <h3>Прототип 17 (Prototype 17)</h3>
+            <p>Редкий пистолет с возможностью стрельбы очередью по 3 патрона.</p>
+            <div class="stats">
+                <span>Урон: <strong>45</strong></span>
+                <span>Верстак: <strong>Только лут</strong></span>
+            </div>
+            <img src="17g.jpg" alt="глок" class="card-img">
+        </div>
+
+        <div class="card card-nailgun">
+            <h3>Гвоздомёт</h3>
+            <p>Самое дешёвое скорострельное оружие для старта, не требующее верстака и пороха.</p>
+            <div class="stats">
+                <span>Урон: <strong>18</strong></span>
+                <span>Верстак: <strong>Не нужен</strong></span>
+            </div>
+            <img src="weapon_02_no_bg.png" alt="гвоздемет, гвоздик ,гвоздедер" class="card-img">
+        </div>
+
+        <div class="card card-eoka card-with-img">
+            <div class="card-info">
+                <h3>Самопал (Eoka)</h3>
+                <p>Однозарядный пистолет из дерева и металла. Стреляет дробью в упор, но срабатывает с 1–4 ударов кремнём.</p>
+                <div class="stats">
+                    <span>Урон: <strong>До 180 в упор</strong></span>
+                    <span>Верстак: <strong>Не нужен</strong></span>
+                </div>
+            </div>
+            <img src="weapon_04_no_bg.png" alt="Самопал" class="card-img">
+        </div>
+    </section>
+
+    <section>
+        <h2>Дробовики</h2>
+
+        <div class="card card-waterpipe card-with-img">
+            <div class="card-info">
+                <h3>Самодельный дробовик (Пайп)</h3>
+                <p>Однозарядный дробовик для засад. Стоит копейки, но требует долгой перезарядки после выстрела.</p>
+                <div class="stats">
+                    <span>Урон: <strong>До 180 в упор</strong></span>
+                    <span>Верстак: <strong>1 ур.</strong></span>
+                </div>
+            </div>
+            <img src="waterpipe.png" alt="Пайп" class="card-img">
+        </div>
+
+        <div class="card card-db">
+            <h3>Двуствольный дробовик (Двушка)</h3>
+            <p>Главное оружие для «крысиных» засад у дверей. Позволяет сделать два смертельных выстрела подряд за секунду.</p>
+            <div class="stats">
+                <span>Урон: <strong>До 180 × 2</strong></span>
+                <span>Верстак: <strong>1 ур.</strong></span>
+            </div>
+            <img src="weapon_03_no_bg.png" alt="двушка" class="card-img">
+        </div>
+
+        <div class="card card-pump card-with-img">
+            <div class="card-info">
+                <h3>Помповый дробовик</h3>
+                <p>Надёжный дробовик на 6 патронов. Хорошо подходит для защиты дома и зачистки тесных помещений.</p>
+                <div class="stats">
+                    <span>Урон: <strong>До 210</strong></span>
+                    <span>Верстак: <strong>2 ур.</strong></span>
+                </div>
+            </div>
+            <img src="pump.png" alt="Помповый дробовик" class="card-img">
+        </div>
+
+        <div class="card card-spas12">
+            <h3>SPAS-12</h3>
+            <p>Полуавтоматический дробовик на 6 патронов с высокой скорострельностью.</p>
+            <div class="stats">
+                <span>Урон: <strong>До 168</strong></span>
+                <span>Верстак: <strong>Только лут / покупка</strong></span>
+            </div>
+            <img src="m4shotgun.png" alt="спас" class="card-img">
+        </div>
+
+        <div class="card card-m4shotgun">
+            <h3>Дробовик M4</h3>
+            <p>Мощный военный полуавтоматический дробовик на 8 патронов с минимальной отдачей.</p>
+            <div class="stats">
+                <span>Урон: <strong>До 210</strong></span>
+                <span>Верстак: <strong>Только лут</strong></span>
+            </div>
+            <img src="weapon_07_no_bg.png" alt="m4 дробовик" class="card-img">
+        </div>
+    </section>
+
+    <section>
+        <h2>Луки, арбалеты и спецвооружение</h2>
+
+        <div class="card card-bow">
+            <h3>Охотничий лук</h3>
+            <p>Базовое оружие каждого кепки на пляже. Бесшумный и дешёвый, не требует верстака.</p>
+            <div class="stats">
+                <span>Урон: <strong>50</strong></span>
+                <span>Верстак: <strong>Не нужен</strong></span>
+            </div>
+            <img src="bow.png" alt="Помповый дробовик" class="card-img">
+        </div>
+
+        <div class="card card-compound">
+            <h3>Блочный лук</h3>
+            <p>При полном натяжении в неподвижном состоянии наносит огромный урон, способный убить в голову с одного выстрела.</p>
+            <div class="stats">
+                <span>Урон: <strong>До 100</strong></span>
+                <span>Верстак: <strong>1 ур.</strong></span>
+            </div>
+            <img src="block.jpg" alt="блочный лук (блочка)" class="card-img">
+        </div>
+
+        <div class="card card-crossbow">
+            <h3>Арбалет</h3>
+            <p>Точное и убойное оружие начала вайпа с быстрым полётом стрелы.</p>
+            <div class="stats">
+                <span>Урон: <strong>60</strong></span>
+                <span>Верстак: <strong>1 ур.</strong></span>
+            </div>
+            <img src="crossbow.png" alt="арболет" class="card-img">
+        </div>
+
+        <div class="card card-minicrossbow">
+            <h3>Мини-арбалет</h3>
+            <p>Многозарядный компактный арбалет для быстрой стрельбы стрелами на ближней дистанции.</p>
+            <div class="stats">
+                <span>Урон: <strong>35</strong></span>
+                <span>Верстак: <strong>1 ур.</strong></span>
+            </div>
+            <img src="mini.jpg" alt="мини арбалет" class="card-img">
+        </div>
+
+        <div class="card card-blowpipe">
+            <h3>Духовая трубка</h3>
+            <p>Бесшумное оружие для стрельбы отравленными и обычными дротиками.</p>
+            <div class="stats">
+                <span>Урон: <strong>20 + яд</strong></span>
+                <span>Верстак: <strong>Не нужен</strong></span>
+            </div>
+            <img src="dyx.jpg" alt="духовая трубка" class="card-img">
+        </div>
+
+        <div class="card card-flamethrower">
+            <h3>Огнемёт</h3>
+            <p>Использует топливо низкого качества. Идеален для сжигания деревянных дверей, шкафов и спальников.</p>
+            <div class="stats">
+                <span>Топливо: <strong>ТНК</strong></span>
+                <span>Верстак: <strong>2 ур.</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-mgl">
+            <h3>Гранатомёт MGL</h3>
+            <p>Шестизарядный барабанный гранатомёт. Выпадает только из тяжёлых ящиков, отлично подходит для обороны.</p>
+            <div class="stats">
+                <span>Урон: <strong>90 (взрыв)</strong></span>
+                <span>Верстак: <strong>Только лут</strong></span>
+            </div>
+        </div>
+
+        <div class="card card-homing">
+            <h3>Ракетница с самонаведением</h3>
+            <p>Специальная пусковая установка для сбивания миникоптеров и транспортных вертолётов.</p>
+            <div class="stats">
+                <span>Цель: <strong>Воздушный транспорт</strong></span>
+                <span>Верстак: <strong>2 ур.</strong></span>
+            </div>
+            <img src="pzrk.jpg" alt="переносный зенитный ракетный комплекст (ПЗРК)" class="card-img">
+        </div>
+    </section>
+
+    <section>
+        <h2>Взрывчатка и гранаты</h2>
+
+        <div class="card card-c4">
+            <h3>Заряд C4 с таймером</h3>
+            <p>Наносит огромный точечный урон по стенам и дверям. Срабатывает через 10 секунд после установки без лишнего шума до взрыва.</p>
+            <div class="stats">
+                <span>Верстак: <strong>3 ур.</strong></span>
+                <span>Сера: <strong>2200</strong></span>
+            </div>
+            <img src="с4.jpg" alt="сишка" class="card-img">
+        </div>
+
+        <div class="card card-rocket">
+            <h3>Ракетница и ракеты</h3>
+            <p>Универсальный инструмент для рейдов: наносит урон по площади, позволяя пробивать сразу до 4 смежных стен.</p>
+            <div class="stats">
+                <span>Верстак: <strong>3 ур.</strong></span>
+                <span>Сера: <strong>1400 / ракета</strong></span>
+            </div>
+            <img src="image_cfd8bddf.png" alt="ракета боевая" class="card-img">
+            <img src="eoka.png" alt="ракетница" class="card-img">
+        </div>
+
+        <div class="card card-satchel">
+            <h3> связка Бобовых гранат (Сочель)</h3>
+             <img src="56.jpg" alt="сачель" class="card-img">
